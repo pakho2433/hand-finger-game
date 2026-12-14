@@ -1,0 +1,12 @@
+import { chromium } from '/workspace/Game-Anything-main/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-fake-ui-for-media-stream'] });
+const p = await b.newPage();
+p.on('console', m => console.log('console', m.type(), m.text()));
+p.on('pageerror', e => console.log('pageerror', e.message));
+p.on('response', r => { if (r.status() >= 400) console.log('resp', r.status(), r.url()); });
+p.on('requestfailed', r => console.log('fail', r.url(), r.failure()?.errorText));
+await p.goto('http://localhost:18765/');
+await p.waitForTimeout(15000);
+console.log(await p.textContent('#load-status'));
+console.log(await p.evaluate(() => window.__fingerGame ? window.__fingerGame.state.modelSource : 'no state'));
+await b.close();

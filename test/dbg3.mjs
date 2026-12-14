@@ -1,0 +1,12 @@
+import { chromium } from '/workspace/Game-Anything-main/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
+const p = await b.newPage({ viewport: { width: 1180, height: 820 } });
+p.on('console', m => console.log('console', m.type(), m.text()));
+p.on('pageerror', e => console.log('pageerror', e.message));
+await p.goto('http://localhost:18765/');
+await p.waitForTimeout(4000);
+await p.click('#btn-practice');
+await p.waitForTimeout(5000);
+console.log(await p.evaluate(() => ({ err: document.getElementById('modal-error').hidden ? null : document.getElementById('error-title').textContent + ' / ' + document.getElementById('error-text').textContent, screen: window.__fingerGame.state.screen, load: document.getElementById('load-status').textContent })));
+await p.screenshot({ path: '/workspace/hand-finger-game/qa/dbg.png' });
+await b.close();

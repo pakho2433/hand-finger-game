@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>手指魔法大挑戰</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✌️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- 主頁 -->
+  <section id="screen-home" class="screen active">
+    <div class="home-card">
+      <div class="mascot" aria-hidden="true">🖐️</div>
+      <h1>手指魔法大挑戰</h1>
+      <p class="subtitle">用鏡頭追蹤你隻手，睇吓你舉起 <b>1 隻</b> 定 <b>2 隻</b> 手指！</p>
+      <div class="home-buttons">
+        <button id="btn-start" class="btn btn-big btn-orange">🎮 開始挑戰</button>
+        <button id="btn-practice" class="btn btn-big btn-blue">🔍 自由練習</button>
+      </div>
+      <div class="home-row">
+        <button id="btn-help" class="btn btn-small btn-purple">❓ 玩法</button>
+        <button id="btn-sound" class="btn btn-small btn-green">🔊 聲音：開</button>
+      </div>
+      <p id="load-status" class="load-status">準備緊手部追蹤…</p>
+      <p class="version" id="version-label"></p>
+    </div>
+  </section>
+
+  <!-- 鏡頭畫面（遊戲同練習共用） -->
+  <section id="screen-play" class="screen">
+    <header class="topbar">
+      <button id="btn-home" class="btn btn-small btn-purple">🏠 主頁</button>
+      <div class="hud" id="hud">
+        <span class="pill">第 <b id="hud-round">1</b> / <span id="hud-total">10</span> 回合</span>
+        <span class="pill">⭐ <b id="hud-score">0</b></span>
+        <span class="pill" id="hud-combo-pill">🔥 <b id="hud-combo">0</b></span>
+      </div>
+      <div class="mode-title" id="mode-title">自由練習</div>
+    </header>
+
+    <main class="stage">
+      <div class="cam-wrap" id="cam-wrap">
+        <video id="video" playsinline muted autoplay></video>
+        <canvas id="overlay"></canvas>
+        <div class="cam-readout" id="cam-readout">未見到手</div>
+        <div class="no-hand" id="no-hand" hidden>👋 請將手放喺鏡頭前面</div>
+        <div class="flash" id="flash" hidden></div>
+      </div>
+
+      <aside class="panel">
+        <!-- 挑戰模式 -->
+        <div id="panel-game" class="panel-inner">
+          <div class="timer-bar"><div id="timer-fill"></div><span id="timer-text">8.0</span></div>
+          <div class="prompt" id="prompt">
+            <div class="prompt-label">請舉起</div>
+            <div class="prompt-num" id="prompt-num">1</div>
+            <div class="prompt-unit">隻手指</div>
+            <div class="prompt-emoji" id="prompt-emoji">☝️</div>
+          </div>
+          <div class="hold-wrap">
+            <div class="hold-label">保持住…</div>
+            <div class="hold-bar"><div id="hold-fill"></div></div>
+          </div>
+          <div class="feedback" id="feedback"></div>
+        </div>
+
+        <!-- 練習模式 -->
+        <div id="panel-practice" class="panel-inner">
+          <div class="practice-title">而家偵測到</div>
+          <div class="big-readout" id="big-readout">未見到手</div>
+          <div class="finger-list" id="finger-list">
+            <span data-f="thumb">👍 拇指</span>
+            <span data-f="index">☝️ 食指</span>
+            <span data-f="middle">🖐️ 中指</span>
+            <span data-f="ring">💍 無名指</span>
+            <span data-f="pinky">🤙 尾指</span>
+          </div>
+          <p class="tip">試吓舉 1 隻手指、2 隻手指，或者打開成隻手掌。</p>
+        </div>
+      </aside>
+    </main>
+
+    <!-- 回合之間／倒數 -->
+    <div class="overlay-msg" id="overlay-msg" hidden><div id="overlay-msg-text"></div></div>
+  </section>
+
+  <!-- 結果 -->
+  <section id="screen-result" class="screen">
+    <div class="home-card result-card">
+      <h2 id="result-title">挑戰完成！</h2>
+      <div class="stars" id="result-stars">☆☆☆</div>
+      <div class="result-score">得分：<b id="result-score">0</b></div>
+      <div class="result-detail" id="result-detail"></div>
+      <div class="home-buttons">
+        <button id="btn-again" class="btn btn-big btn-orange">🔁 再玩一次</button>
+        <button id="btn-result-home" class="btn btn-big btn-blue">🏠 回主頁</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 鏡頭錯誤 -->
+  <div class="modal" id="modal-error" hidden>
+    <div class="modal-card">
+      <div class="modal-icon">📷</div>
+      <h3 id="error-title">未能開啟鏡頭</h3>
+      <p id="error-text"></p>
+      <div class="home-buttons">
+        <button id="btn-error-retry" class="btn btn-big btn-orange">🔄 再試一次</button>
+        <button id="btn-error-home" class="btn btn-big btn-blue">🏠 回主頁</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 玩法 -->
+  <div class="modal" id="modal-help" hidden>
+    <div class="modal-card help-card">
+      <h3>❓ 玩法</h3>
+      <ol>
+        <li>撳「開始挑戰」，允許瀏覽器使用鏡頭。</li>
+        <li>面向鏡頭，將一隻手放喺鏡頭前面。</li>
+        <li>畫面會叫你「舉 1 隻手指」或者「舉 2 隻手指」。</li>
+        <li>照住做，<b>保持大約 1 秒</b> 就得分！</li>
+        <li>每回合有 8 秒，連續答啱有額外分數。一共 10 回合。</li>
+      </ol>
+      <p>「自由練習」會即時顯示鏡頭見到你舉咗幾多隻手指。</p>
+      <button id="btn-help-close" class="btn btn-big btn-purple">明白了！</button>
+    </div>
+  </div>
+</div>
+
+<script src="fingers.js"></script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
