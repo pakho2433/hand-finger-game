@@ -1,0 +1,15 @@
+import { chromium } from '/workspace/Game-Anything-main/node_modules/playwright/index.mjs';
+const base = process.argv[2] || 'http://localhost:18765/';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--use-file-for-fake-video-capture=/workspace/hand-finger-game/test/fake_one.y4m'] });
+const p = await b.newPage({ viewport: { width: 1180, height: 820 } });
+p.on('console', m => { if (['error','warning'].includes(m.type())) console.log('console', m.type(), m.text().slice(0,200)); });
+p.on('pageerror', e => console.log('pageerror', e.message));
+await p.goto(base);
+await p.waitForTimeout(5000);
+await p.screenshot({ path: '/workspace/hand-finger-game/qa/local2-home.png' });
+console.log(await p.textContent('#version-label'), await p.textContent('#load-status'));
+await p.click('#btn-balloon');
+await p.waitForTimeout(8000);
+console.log('balloon', await p.evaluate(() => { const b = window.__games2.balloon; return JSON.stringify({ screen: window.HFG.state.screen, active: b.active, score: b.score, byHand: b.poppedByHand, list: b.list.length, ptrs: b.pointers.length, left: b.timeLeft }); }));
+await p.screenshot({ path: '/workspace/hand-finger-game/qa/local2-balloon.png' });
+await b.close();

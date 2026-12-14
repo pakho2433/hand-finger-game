@@ -1,0 +1,21 @@
+akimbo.png       pose= hips     scores= {'hips': 1}
+kylie.jpg        pose= hips     scores= {'hips': 1}
+ranger.jpg       pose= one_leg  scores= {'arms_up': 0.43, 'one_leg': 1.62}
+squatth.jpg no pose
+tpose.png        pose= t_pose   scores= {'t_pose': 1.74}
+tree.jpg         pose= one_leg  scores= {'arms_up': 0.9, 'one_leg': 1.48}
+tree2.jpg        pose= None     scores= {}
+stand.jpg        pose= None     scores= {}
+children.jpg     pose= None     scores= {}
+jj.jpg           pose= arms_up  scores= {'arms_up': 0.8}
+sq1.jpg          pose= squat    scores= {'squat': 1.04}
+sq2.jpg          pose= t_pose   scores= {'t_pose': 1.33}
+sq3.jpg          pose= squat    scores= {'t_pose': 3.54, 'squat': 1.02}
+sq4.jpg          pose= arms_up  scores= {'arms_up': 0.39}
+frames_01.png    pose= None     scores= {}
+frames_02.png    pose= None     scores= {}
+frames_03.png    pose= squat    scores= {'squat': 1.34}
+frames_04.png    pose= None     scores= {}
+frames_05.png    pose= None     scores= {}
+frames_06.png    pose= squat    scores= {'squat': 1.43}
+frames_07.png    pose= None     scores= {}

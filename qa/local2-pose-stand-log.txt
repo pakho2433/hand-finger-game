@@ -1,0 +1,5 @@
+local2 pose-stand pose model source: 內置
+local2 pose-stand 0.1s {"round":1,"target":"arms_up","detected":null,"matches":[],"hold":0,"done":0,"status":"跟住做：雙手舉高"}
+local2 pose-stand 15.0s {"round":2,"target":"arms_up","detected":null,"matches":[],"hold":0,"done":1,"status":"⏰ 下一個動作！"}
+local2 pose-stand END {"results":[{"target":"arms_up","ok":false}],"holdLog":[],"score":0,"screen":"pose"} | shown: 0 ☆☆☆
+local2 pose-stand errors: []

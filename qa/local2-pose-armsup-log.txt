@@ -1,0 +1,21 @@
+local2 pose-armsup pose model source: 內置
+local2 pose-armsup 0.2s {"round":1,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.19,"done":0,"status":"✅ 做啱喇！保持住…"}
+local2 pose-armsup 1.5s {"round":2,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":1,"done":1,"status":"🎉 成功！+10"}
+local2 pose-armsup 3.2s {"round":2,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0,"done":1,"status":"✅ 做啱喇！保持住…"}
+local2 pose-armsup 3.5s {"round":2,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.18,"done":1,"status":"✅ 做啱喇！保持住…"}
+local2 pose-armsup 4.7s {"round":3,"target":"t_pose","detected":"arms_up","matches":["arms_up"],"hold":1,"done":2,"status":"🎉 成功！+10"}
+local2 pose-armsup 6.2s {"round":3,"target":"t_pose","detected":"arms_up","matches":["arms_up"],"hold":0,"done":2,"status":"🎉 成功！+10"}
+local2 pose-armsup 21.5s {"round":4,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0,"done":3,"status":"⏰ 下一個動作！"}
+local2 pose-armsup 23.5s {"round":4,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.17,"done":3,"status":"✅ 做啱喇！保持住…"}
+local2 pose-armsup 25.0s {"round":5,"target":"one_leg","detected":"arms_up","matches":["arms_up"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+local2 pose-armsup 26.5s {"round":5,"target":"one_leg","detected":"arms_up","matches":["arms_up"],"hold":0,"done":4,"status":"🎉 成功！+10"}
+local2 pose-armsup 41.7s {"round":6,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0,"done":5,"status":"⏰ 下一個動作！"}
+local2 pose-armsup 43.5s {"round":6,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.08,"done":5,"status":"✅ 做啱喇！保持住…"}
+local2 pose-armsup 45.1s {"round":7,"target":"hips","detected":"arms_up","matches":["arms_up"],"hold":1,"done":6,"status":"🎉 成功！+10"}
+local2 pose-armsup 46.5s {"round":7,"target":"hips","detected":"arms_up","matches":["arms_up"],"hold":0,"done":6,"status":"🎉 成功！+10"}
+local2 pose-armsup 61.8s {"round":8,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0,"done":7,"status":"⏰ 下一個動作！"}
+local2 pose-armsup 63.6s {"round":8,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.09,"done":7,"status":"✅ 做啱喇！保持住…"}
+local2 pose-armsup 65.2s {"round":9,"detected":"arms_up","matches":["arms_up"],"hold":1,"done":8,"status":"🎉 成功！+10"}
+local2 pose-armsup 66.7s {"round":9,"detected":"arms_up","matches":["arms_up"],"hold":1,"done":8,"status":"🎉 成功！+10"}
+local2 pose-armsup END {"results":[{"target":"arms_up","ok":true},{"target":"arms_up","ok":true},{"target":"t_pose","ok":false},{"target":"arms_up","ok":true},{"target":"one_leg","ok":false},{"target":"arms_up","ok":true},{"target":"hips","ok":false},{"target":"arms_up","ok":true}],"holdLog":[{"target":"arms_up","heldMs":1600},{"target":"arms_up","heldMs":1500},{"target":"arms_up","heldMs":1617},{"target":"arms_up","heldMs":1583},{"target":"arms_up","heldMs":1550}],"score":50,"screen":"result2"} | shown: 50 ★★☆
+local2 pose-armsup errors: []

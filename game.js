@@ -1,5 +1,5 @@
 // 手指魔法大挑戰 — 鏡頭手部追蹤遊戲
-const VERSION = '20261214-hand1';
+const VERSION = '20261214-games3';
 const MP_VERSION = '1.4.0';
 
 const $ = (id) => document.getElementById(id);
@@ -383,6 +383,7 @@ function goHome() {
 async function enterMode(mode) {
   $('modal-error').hidden = true;
   state.pendingMode = mode;
+  state.lastFingerMode = mode;
   state.stable = null; state.candidate = null;
   setReadout(null);
   try {
@@ -410,7 +411,7 @@ async function enterMode(mode) {
 $('btn-start').addEventListener('click', () => { sfx.click(); enterMode('game'); });
 $('btn-practice').addEventListener('click', () => { sfx.click(); enterMode('practice'); });
 $('btn-home').addEventListener('click', () => { sfx.click(); goHome(); });
-$('btn-again').addEventListener('click', () => { sfx.click(); enterMode('game'); });
+$('btn-again').addEventListener('click', () => { sfx.click(); enterMode(state.lastFingerMode || 'game'); });
 $('btn-result-home').addEventListener('click', () => { sfx.click(); goHome(); });
 $('btn-help').addEventListener('click', () => { sfx.click(); $('modal-help').hidden = false; });
 $('btn-help-close').addEventListener('click', () => { sfx.click(); $('modal-help').hidden = true; });
@@ -431,3 +432,6 @@ requestAnimationFrame(loop);
 
 // 測試用
 window.__fingerGame = { state, VERSION, onDetection, setReadout };
+
+// 俾 games2.js（篤爆氣球、全身動作）共用
+window.HFG = { state, sfx, tone, startCamera, stopCamera, showScreen, cameraErrorInfo, showError, setLoad, VERSION };

@@ -1,0 +1,16 @@
+live load-status: ✅ 手部追蹤已準備好 | version: 版本 20261214-hand1 | model source: 內置
+live [one-finger video] practice readout: 1 隻手指 | big: 1 隻手指 | fingers up: 👍 拇指 ☝️ 食指
+live [one-finger video] targets: 2,1,1,1,2,2,2,2,1,1
+live   round 2 target 1, readout 1 隻手指 hold 100%
+live [one-finger video] results: 2✗ 1✓ 1✓ 1✓ 2✗ 2✗ 2✗ 2✗ 1✓ 1✓ | score: 80 | stars: ★☆☆
+live [one-finger video] every target-1 round scored and every target-2 round timed out: true
+live errors: [] bad responses: []
+live load-status: ✅ 手部追蹤已準備好 | version: 版本 20261214-hand1 | model source: 內置
+live [two-finger video] practice readout: 2 隻手指 | fingers up: ☝️ 食指 🖐️ 中指
+live [two-finger video] first rounds: 1✗ 1✗ | consistent: true
+live errors: [] bad responses: []
+live load-status: ✅ 手部追蹤已準備好 | version: 版本 20261214-hand1 | model source: 內置
+live [no camera] modal: 搵唔到鏡頭 / 呢部裝置似乎冇鏡頭，或者鏡頭未連接。請用有前鏡頭嘅 iPad、平板電腦或電腦。
+live [permission denied] modal: 未獲准使用鏡頭 / 瀏覽器拒絕咗使用鏡頭。請喺網址列旁邊嘅設定（或 iPad「設定」→ Safari → 相機）允許使用相機，然後撳「再試一次」。
+live load-status: ✅ 手部追蹤已準備好 | version: 版本 20261214-hand1 | model source: 內置
+live [iPad portrait] readout: 2 隻手指 | viewport meta: width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover | touch-action: manipulation

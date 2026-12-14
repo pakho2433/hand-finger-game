@@ -1,0 +1,13 @@
+import { chromium } from '/workspace/Game-Anything-main/node_modules/playwright/index.mjs';
+const video = process.argv[2];
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--use-file-for-fake-video-capture=' + video] });
+const ctx = await b.newContext({ viewport: { width: 1180, height: 820 }, permissions: ['camera'] });
+const page = await ctx.newPage();
+await page.goto('http://localhost:18765/');
+await page.click('#btn-pose');
+await page.waitForFunction(() => window.__games2.pose.active, null, { timeout: 30000 });
+await page.waitForTimeout(1500);
+const out = await page.evaluate(() => { const p = window.__games2.pose; const r = p.lastResult; const v = document.getElementById('video-pose'); return { vw: v.videoWidth, vh: v.videoHeight, res: r && { pose: r.pose, matches: r.matches, legsSeen: r.legsSeen, f: r.f && Object.fromEntries(Object.entries(r.f).filter(([k,v]) => typeof v === 'number').map(([k,v]) => [k, +v.toFixed(2)])) }, lm: p.landmarks && p.landmarks.map(q => [+q.x.toFixed(2), +q.y.toFixed(2), +(q.visibility||0).toFixed(2)]) }; });
+console.log(JSON.stringify(out));
+await page.screenshot({ path: '/workspace/hand-finger-game/qa/dbg-squat.png' });
+await b.close();

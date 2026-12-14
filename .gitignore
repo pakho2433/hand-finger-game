@@ -1,3 +1,7 @@
 test/*.y4m
 test/*.mp4
 test/*_pad.png
+test/pose/*.y4m
+test/pose/*.mp4
+test/pose/*.webm
+test/pose/
