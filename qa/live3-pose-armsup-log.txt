@@ -1,0 +1,9 @@
+live3 pose-armsup pose model source: 內置
+live3 pose-armsup 0.1s {"round":1,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0,"done":0,"status":"✅ 做啱喇！保持住…"}
+live3 pose-armsup 0.3s {"round":1,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.08,"done":0,"status":"✅ 做啱喇！保持住…"}
+live3 pose-armsup 1.6s {"round":2,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":1,"done":1,"status":"🎉 成功！+10"}
+live3 pose-armsup 3.2s {"round":2,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0,"done":1,"status":"🎉 成功！+10"}
+live3 pose-armsup 3.5s {"round":2,"target":"arms_up","detected":"arms_up","matches":["arms_up"],"hold":0.08,"done":1,"status":"✅ 做啱喇！保持住…"}
+live3 pose-armsup 5.1s {"round":3,"detected":"arms_up","matches":["arms_up"],"hold":1,"done":2,"status":"🎉 成功！+10"}
+live3 pose-armsup END {"results":[{"target":"arms_up","ok":true},{"target":"arms_up","ok":true}],"holdLog":[{"target":"arms_up","heldMs":1500},{"target":"arms_up","heldMs":1600}],"score":20,"screen":"pose"} | shown: 0 ☆☆☆
+live3 pose-armsup errors: ["pageerror: Cannot read properties of undefined (reading 'name')"]

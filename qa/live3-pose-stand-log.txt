@@ -1,0 +1,5 @@
+live3 pose-stand pose model source: 內置
+live3 pose-stand 0.1s {"round":1,"target":"arms_up","detected":null,"matches":[],"hold":0,"done":0,"status":"跟住做：雙手舉高"}
+live3 pose-stand 14.9s {"round":2,"detected":null,"matches":[],"hold":0,"done":1,"status":"⏰ 下一個動作！"}
+live3 pose-stand END {"results":[{"target":"arms_up","ok":false}],"holdLog":[],"score":0,"screen":"pose"} | shown: 0 ☆☆☆
+live3 pose-stand errors: ["pageerror: Cannot read properties of undefined (reading 'name')"]

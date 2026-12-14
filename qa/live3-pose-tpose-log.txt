@@ -1,0 +1,9 @@
+live3 pose-tpose pose model source: 內置
+live3 pose-tpose 0.1s {"round":1,"target":"t_pose","detected":"t_pose","matches":["t_pose"],"hold":0,"done":0,"status":"✅ 做啱喇！保持住…"}
+live3 pose-tpose 0.4s {"round":1,"target":"t_pose","detected":"t_pose","matches":["t_pose"],"hold":0.16,"done":0,"status":"✅ 做啱喇！保持住…"}
+live3 pose-tpose 1.7s {"round":2,"target":"t_pose","detected":"t_pose","matches":["t_pose"],"hold":1,"done":1,"status":"🎉 成功！+10"}
+live3 pose-tpose 3.2s {"round":2,"target":"t_pose","detected":"t_pose","matches":["t_pose"],"hold":0,"done":1,"status":"🎉 成功！+10"}
+live3 pose-tpose 3.5s {"round":2,"target":"t_pose","detected":"t_pose","matches":["t_pose"],"hold":0.08,"done":1,"status":"✅ 做啱喇！保持住…"}
+live3 pose-tpose 4.9s {"round":3,"detected":"t_pose","matches":["t_pose"],"hold":1,"done":2,"status":"🎉 成功！+10"}
+live3 pose-tpose END {"results":[{"target":"t_pose","ok":true},{"target":"t_pose","ok":true}],"holdLog":[{"target":"t_pose","heldMs":1517},{"target":"t_pose","heldMs":1550}],"score":20,"screen":"pose"} | shown: 0 ☆☆☆
+live3 pose-tpose errors: ["pageerror: Cannot read properties of undefined (reading 'name')"]

@@ -1,0 +1,13 @@
+live3 version: 版本 20261214-games3
+live3 version: 版本 20261214-games3
+live3 [finger] practice readout: 1 隻手指
+live3 [finger] challenge results: 1✓ 1✓ 1✓ 2✗ 1✓ 2✗ 2✗ 2✗ 1✓ 2✗ consistent: true score: 80
+live3 [finger] errors: []
+live3 version: 版本 20261214-games3
+live3 [balloon-hand] mid: {"active":true,"score":0,"byHand":0,"ptrs":10,"left":23.77990000000149,"screen":"balloon","fx":0}
+live3 [balloon-hand] first pop: {"active":true,"score":1,"byHand":1,"ptrs":10,"left":9.86380000000149,"screen":"balloon","fx":16}
+live3 [balloon-hand] end: {"score":1,"byHand":1,"byTap":0,"active":false} | title: ⏰ 時間到！ | score shown: 1 | stars: ☆☆☆ | elapsed since start(s): 30.3
+live3 [balloon-hand] errors: []
+live3 version: 版本 20261214-games3
+live3 [balloon-tap fallback] taps: 18 {"score":18,"byHand":0,"byTap":18} | detail: 30 秒內爆咗 18 個氣球 🎈用手篤爆：0 個 用手指撳爆：18 個👍 做得好！
+live3 [balloon-tap] errors: []

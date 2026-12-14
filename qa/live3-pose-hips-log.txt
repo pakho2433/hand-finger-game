@@ -1,0 +1,9 @@
+live3 pose-hips pose model source: 內置
+live3 pose-hips 0.1s {"round":1,"target":"hips","detected":"hips","matches":["hips"],"hold":0,"done":0,"status":"✅ 做啱喇！保持住…"}
+live3 pose-hips 0.4s {"round":1,"target":"hips","detected":"hips","matches":["hips"],"hold":0.17,"done":0,"status":"✅ 做啱喇！保持住…"}
+live3 pose-hips 1.8s {"round":2,"target":"hips","detected":"hips","matches":["hips"],"hold":1,"done":1,"status":"🎉 成功！+10"}
+live3 pose-hips 3.3s {"round":2,"target":"hips","detected":"hips","matches":["hips"],"hold":0,"done":1,"status":"🎉 成功！+10"}
+live3 pose-hips 3.6s {"round":2,"target":"hips","detected":"hips","matches":["hips"],"hold":0.12,"done":1,"status":"✅ 做啱喇！保持住…"}
+live3 pose-hips 5.1s {"round":3,"detected":"hips","matches":["hips"],"hold":1,"done":2,"status":"🎉 成功！+10"}
+live3 pose-hips END {"results":[{"target":"hips","ok":true},{"target":"hips","ok":true}],"holdLog":[{"target":"hips","heldMs":1633},{"target":"hips","heldMs":1617}],"score":20,"screen":"pose"} | shown: 0 ☆☆☆
+live3 pose-hips errors: ["pageerror: Cannot read properties of undefined (reading 'name')"]

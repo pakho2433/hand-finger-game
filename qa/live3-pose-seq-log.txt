@@ -1,0 +1,67 @@
+live3 pose-seq pose model source: 內置
+live3 pose-seq 0.0s {"round":1,"target":"squat","detected":"arms_up","matches":["arms_up"],"hold":0,"done":0,"status":"而家見到：雙手舉高"}
+live3 pose-seq 0.8s {"round":1,"target":"squat","detected":null,"matches":[],"hold":0,"done":0,"status":"跟住做：蹲低"}
+live3 pose-seq 3.9s {"round":1,"target":"squat","detected":"t_pose","matches":["t_pose"],"hold":0,"done":0,"status":"而家見到：雙手平舉"}
+live3 pose-seq 10.0s {"round":1,"target":"squat","detected":null,"matches":[],"hold":0,"done":0,"status":"跟住做：蹲低"}
+live3 pose-seq 12.9s {"round":1,"target":"squat","detected":"one_leg","matches":["arms_up","one_leg"],"hold":0,"done":0,"status":"而家見到：單腳企"}
+live3 pose-seq 15.2s {"round":2,"target":"arms_up","detected":"one_leg","matches":["arms_up","one_leg"],"hold":0,"done":1,"status":"⏰ 下一個動作！"}
+live3 pose-seq 16.8s {"round":2,"target":"arms_up","detected":"one_leg","matches":["arms_up","one_leg"],"hold":0.08,"done":1,"status":"✅ 做啱喇！保持住…"}
+live3 pose-seq 18.3s {"round":3,"target":"hips","detected":"one_leg","matches":["arms_up","one_leg"],"hold":1,"done":2,"status":"🎉 成功！+10"}
+live3 pose-seq 18.9s {"round":3,"target":"hips","detected":null,"matches":[],"hold":1,"done":2,"status":"🎉 成功！+10"}
+live3 pose-seq 19.8s {"round":3,"target":"hips","detected":null,"matches":[],"hold":0,"done":2,"status":"🎉 成功！+10"}
+live3 pose-seq 22.2s {"round":3,"target":"hips","detected":"hips","matches":["hips"],"hold":0.08,"done":2,"status":"✅ 做啱喇！保持住…"}
+live3 pose-seq 23.7s {"round":4,"target":"t_pose","detected":"hips","matches":["hips"],"hold":1,"done":3,"status":"🎉 成功！+10"}
+live3 pose-seq 25.4s {"round":4,"target":"t_pose","detected":"hips","matches":["hips"],"hold":0,"done":3,"status":"而家見到：雙手叉腰"}
+live3 pose-seq 27.9s {"round":4,"target":"t_pose","detected":null,"matches":[],"hold":0,"done":3,"status":"跟住做：雙手平舉"}
+live3 pose-seq 31.0s {"round":4,"target":"t_pose","detected":"squat","matches":["squat"],"hold":0,"done":3,"status":"而家見到：蹲低"}
+live3 pose-seq 32.1s {"round":4,"target":"t_pose","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":3,"status":"✅ 做啱喇！保持住…"}
+live3 pose-seq 32.3s {"round":4,"target":"t_pose","detected":"squat","matches":["t_pose","squat"],"hold":0.1,"done":3,"status":"✅ 做啱喇！保持住…"}
+live3 pose-seq 32.8s {"round":4,"target":"t_pose","detected":"squat","matches":["squat"],"hold":0.39,"done":3,"status":"而家見到：蹲低"}
+live3 pose-seq 33.0s {"round":4,"target":"t_pose","detected":"squat","matches":["t_pose","squat"],"hold":0.58,"done":3,"status":"✅ 做啱喇！保持住…"}
+live3 pose-seq 33.3s {"round":4,"target":"t_pose","detected":"squat","matches":["squat"],"hold":0.67,"done":3,"status":"而家見到：蹲低"}
+live3 pose-seq 33.4s {"round":4,"target":"t_pose","detected":"squat","matches":["t_pose","squat"],"hold":0.86,"done":3,"status":"✅ 做啱喇！保持住…"}
+live3 pose-seq 33.7s {"round":4,"target":"t_pose","detected":"squat","matches":["squat"],"hold":0.96,"done":3,"status":"而家見到：蹲低"}
+live3 pose-seq 33.8s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 34.1s {"round":5,"target":"one_leg","detected":"squat","matches":["squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 34.3s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 34.6s {"round":5,"target":"one_leg","detected":"squat","matches":["squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 34.8s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 35.1s {"round":5,"target":"one_leg","detected":"squat","matches":["squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 35.2s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":1,"done":4,"status":"🎉 成功！+10"}
+live3 pose-seq 35.5s {"round":5,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":4,"status":"而家見到：蹲低"}
+live3 pose-seq 35.6s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":4,"status":"而家見到：蹲低"}
+live3 pose-seq 35.9s {"round":5,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":4,"status":"而家見到：蹲低"}
+live3 pose-seq 36.0s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":4,"status":"而家見到：蹲低"}
+live3 pose-seq 36.2s {"round":5,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":4,"status":"而家見到：蹲低"}
+live3 pose-seq 36.5s {"round":5,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":4,"status":"而家見到：蹲低"}
+live3 pose-seq 36.9s {"round":5,"target":"one_leg","detected":null,"matches":[],"hold":0,"done":4,"status":"跟住做：單腳企"}
+live3 pose-seq 40.6s {"round":5,"target":"one_leg","detected":"arms_up","matches":["arms_up"],"hold":0,"done":4,"status":"而家見到：雙手舉高"}
+live3 pose-seq 46.7s {"round":5,"target":"one_leg","detected":null,"matches":[],"hold":0,"done":4,"status":"跟住做：單腳企"}
+live3 pose-seq 49.6s {"round":5,"target":"one_leg","detected":"t_pose","matches":["t_pose"],"hold":0,"done":4,"status":"而家見到：雙手平舉"}
+live3 pose-seq 50.6s {"round":6,"target":"squat","detected":"t_pose","matches":["t_pose"],"hold":0,"done":5,"status":"⏰ 下一個動作！"}
+live3 pose-seq 55.7s {"round":6,"target":"squat","detected":null,"matches":[],"hold":0,"done":5,"status":"跟住做：蹲低"}
+live3 pose-seq 58.6s {"round":6,"target":"squat","detected":"one_leg","matches":["arms_up","one_leg"],"hold":0,"done":5,"status":"而家見到：單腳企"}
+live3 pose-seq 64.6s {"round":6,"target":"squat","detected":null,"matches":[],"hold":0,"done":5,"status":"跟住做：蹲低"}
+live3 pose-seq 67.4s {"round":7,"target":"one_leg","detected":null,"matches":[],"hold":0,"done":6,"status":"⏰ 下一個動作！"}
+live3 pose-seq 68.0s {"round":7,"target":"one_leg","detected":"hips","matches":["hips"],"hold":0,"done":6,"status":"⏰ 下一個動作！"}
+live3 pose-seq 73.5s {"round":7,"target":"one_leg","detected":null,"matches":[],"hold":0,"done":6,"status":"跟住做：單腳企"}
+live3 pose-seq 76.8s {"round":7,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 77.9s {"round":7,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 78.9s {"round":7,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 79.1s {"round":7,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 80.1s {"round":7,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 80.4s {"round":7,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 80.8s {"round":7,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 81.1s {"round":7,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 81.5s {"round":7,"target":"one_leg","detected":"squat","matches":["squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 81.8s {"round":7,"target":"one_leg","detected":"squat","matches":["t_pose","squat"],"hold":0,"done":6,"status":"而家見到：蹲低"}
+live3 pose-seq 82.6s {"round":7,"target":"one_leg","detected":null,"matches":[],"hold":0,"done":6,"status":"跟住做：單腳企"}
+live3 pose-seq 84.0s {"round":8,"target":"hips","detected":null,"matches":[],"hold":0,"done":7,"status":"⏰ 下一個動作！"}
+live3 pose-seq 86.6s {"round":8,"target":"hips","detected":"arms_up","matches":["arms_up"],"hold":0,"done":7,"status":"而家見到：雙手舉高"}
+live3 pose-seq 92.6s {"round":8,"target":"hips","detected":null,"matches":[],"hold":0,"done":7,"status":"跟住做：雙手叉腰"}
+live3 pose-seq 95.5s {"round":8,"target":"hips","detected":"t_pose","matches":["t_pose"],"hold":0,"done":7,"status":"而家見到：雙手平舉"}
+live3 pose-seq 100.8s {"round":9,"detected":"t_pose","matches":["t_pose"],"hold":0,"done":8,"status":"⏰ 下一個動作！"}
+live3 pose-seq 101.5s {"round":9,"detected":null,"matches":[],"hold":0,"done":8,"status":"⏰ 下一個動作！"}
+live3 pose-seq 102.4s {"round":9,"detected":null,"matches":[],"hold":0,"done":8,"status":"⏰ 下一個動作！"}
+live3 pose-seq END {"results":[{"target":"squat","ok":false},{"target":"arms_up","ok":true},{"target":"hips","ok":true},{"target":"t_pose","ok":true},{"target":"one_leg","ok":false},{"target":"squat","ok":false},{"target":"one_leg","ok":false},{"target":"hips","ok":false}],"holdLog":[{"target":"arms_up","heldMs":1567},{"target":"hips","heldMs":1567},{"target":"t_pose","heldMs":1717}],"score":30,"screen":"result2"} | shown: 30 ★☆☆
+live3 pose-seq errors: []
